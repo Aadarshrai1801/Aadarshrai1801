@@ -10,7 +10,7 @@
 
 # About Me
 
-I am an aspiring **AI and Machine Learning Engineer** focused on building practical, production-oriented machine learning systems and intelligent applications. My experience spans machine learning, deep learning, NLP, computer vision, data engineering, web development, and model deployment.
+I am an **AI and Machine Learning Engineer** focused on building practical, production-oriented machine learning systems and intelligent applications. My experience spans machine learning, deep learning, NLP, computer vision, data engineering, web development, and model deployment.
 
 I specialize in developing end-to-end solutions—from data collection and preprocessing to model training, evaluation, API development, and deployment. I have hands-on experience with **Python, TensorFlow, Scikit-learn, Flask, FastAPI, MongoDB, MLflow, Docker, Playwright, and cloud deployment**, with a particular interest in building reliable systems that solve real-world problems.
 
