@@ -10,7 +10,7 @@
 
 # About Me
 
-I am an **AI and Machine Learning Engineer** focused on building practical, production-oriented machine learning systems and intelligent applications. My experience spans machine learning, deep learning, NLP, computer vision, data engineering, web development, and model deployment.
+I am an aspiring **AI and Machine Learning Engineer** focused on building practical, production-oriented machine learning systems and intelligent applications. My experience spans machine learning, deep learning, NLP, computer vision, data engineering, web development, and model deployment.
 
 I specialize in developing end-to-end solutions—from data collection and preprocessing to model training, evaluation, API development, and deployment. I have hands-on experience with **Python, TensorFlow, Scikit-learn, Flask, FastAPI, MongoDB, MLflow, Docker, Playwright, and cloud deployment**, with a particular interest in building reliable systems that solve real-world problems.
 
@@ -24,13 +24,9 @@ I specialize in developing end-to-end solutions—from data collection and prepr
 * **Description**: A price intelligence platform that collects and analyzes product prices across major UAE supermarkets to help users compare prices and track market trends.
 * **Key Features**:
 
-  * Automates product discovery and price extraction across Carrefour, Lulu, Kibsons, Union Coop, and Barakat.
-  * Uses Playwright-based scraping pipelines to handle dynamic e-commerce websites.
-  * Normalizes product weights and prices into comparable **price-per-kilogram** metrics.
-  * Stores historical pricing data in MongoDB for price tracking and analysis.
-  * Provides APIs for asynchronous scraping jobs, historical data, and product metadata.
-  * Implements price-change tracking to identify increases and decreases over time.
-  * Designed with deployment constraints in mind, including browser automation and memory optimization for cloud environments.
+  * Automates price extraction across major UAE supermarkets using Playwright-based scraping pipelines.
+  * Normalizes prices into comparable price-per-kilogram metrics and tracks historical trends in MongoDB.
+  * Provides APIs for scraping jobs, historical data, and product metadata, optimized for cloud deployment.
 
 ### [Plantix](https://github.com/Aadarshrai1801/Plantix)
 
@@ -40,9 +36,7 @@ I specialize in developing end-to-end solutions—from data collection and prepr
 * **Description**: An intelligent computer system designed to analyze plants images and find disease present in them.
 * **Key Features**:
 
-  * Uses deep learning models for image-based classification and prediction.
-  * Uses GPU-accelerated training workflows for computationally intensive deep learning workloads.
-  * Designed as an end-to-end pipeline from image preprocessing through model inference.
+  * End-to-end deep learning pipeline for image-based disease classification, using GPU-accelerated training.
 
 ### [IntelliCast](https://github.com/Aadarshrai1801/Intellicast)
 
@@ -52,11 +46,7 @@ I specialize in developing end-to-end solutions—from data collection and prepr
 - **Description**: An intelligent medical chatbot designed to provide users with conversational healthcare information by understanding natural-language queries and retrieving relevant medical knowledge.
 - **Key Features**:
   
-  * Uses NLP and LLM-based techniques to understand and respond to medical queries.
-  * Implements Retrieval-Augmented Generation (RAG) for context-aware and knowledge-grounded responses.
-  * Integrates a medical knowledge base with semantic search for relevant information retrieval.
-  * Provides an interactive conversational interface for users through Streamlit.
-  * Delivers informative, accessible, and contextually relevant healthcare guidance.
+  * Uses RAG and semantic search over a medical knowledge base to deliver context-aware healthcare guidance through an interactive Streamlit interface.
 
 ### [QuickShow](https://github.com/Aadarshrai1801/QuickShow)
 
@@ -66,11 +56,7 @@ I specialize in developing end-to-end solutions—from data collection and prepr
 * **Description**: A full-stack movie ticket booking platform designed to provide users with a streamlined experience for discovering movies and managing bookings.
 * **Key Features**:
 
-  * Implements a modern React-based frontend for browsing and interacting with movie content.
-  * Uses Node.js and Express for backend API development.
-  * Integrates MongoDB for persistent application data.
-  * Implements user-oriented booking and movie management workflows.
-  * Demonstrates full-stack application development from frontend interface to backend services.
+  * React frontend with a Node.js/Express/MongoDB backend, supporting end-to-end movie browsing and booking workflows.
 
 ## Technical Proficiency
 
