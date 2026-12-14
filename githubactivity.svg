@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 184" width="820" height="184" role="img" aria-label="GitHub Activity">
+  <defs>
+    <style>
+      .card {
+        fill: #0b0d13;
+        stroke: #21262d;
+        stroke-width: 1;
+      }
+      .accent-rule {
+        stroke: #262b35;
+        stroke-width: 1;
+      }
+      .heading {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 21px;
+        font-weight: 700;
+        fill: #f4deb0;
+        clip-path: inset(0 100% 0 0);
+        animation: stream 0.45s linear 0.30s forwards;
+      }
+      .body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 14.5px;
+        font-weight: 400;
+        fill: #e6edf3;
+        clip-path: inset(0 100% 0 0);
+      }
+      .hl {
+        font-weight: 600;
+        fill: #f4deb0;
+      }
+      .l1 { animation: stream 0.72s linear 0.78s forwards; }
+      .l2 { animation: stream 0.68s linear 1.51s forwards; }
+      .l3 { animation: stream 0.72s linear 2.20s forwards; }
+      .l4 { animation: stream 0.28s linear 2.93s forwards; }
+
+      .status-dot {
+        fill: #d4aa63;
+        animation: pulse 1.2s ease-in-out infinite;
+      }
+      .status-txt {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 11px;
+        fill: #8b949e;
+      }
+
+      @keyframes stream {
+        from { clip-path: inset(0 100% 0 0); }
+        to { clip-path: inset(0 0% 0 0); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .heading, .body {
+          animation: none;
+          clip-path: inset(0 0% 0 0);
+        }
+        .status-dot { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect class="card" x="0.5" y="0.5" width="819" height="183" rx="10" />
+  <circle class="status-dot" cx="744" cy="31" r="3" />
+  <text class="status-txt" x="753" y="35">stream</text>
+
+  <text class="heading" x="28" y="38">GitHub Activity</text>
+  <line class="accent-rule" x1="28" y1="52" x2="792" y2="52" />
+
+  <text class="body l1" x="28" y="82">I use GitHub to document and build projects across <tspan class="hl">machine learning, artificial</tspan></text>
+  <text class="body l2" x="28" y="106"><tspan class="hl">intelligence, web development, automation, and data-driven applications.</tspan> My</text>
+  <text class="body l3" x="28" y="130">repositories focus on practical implementations and end-to-end systems rather than</text>
+  <text class="body l4" x="28" y="154">isolated experiments.</text>
+</svg>

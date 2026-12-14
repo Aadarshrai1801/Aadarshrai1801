@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 58" width="820" height="58" role="img" aria-label="Technical Proficiency">
+  <defs>
+    <style>
+      .card {
+        fill: #0b0d13;
+        stroke: #21262d;
+        stroke-width: 1;
+      }
+      .heading {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+        fill: #f4deb0;
+        clip-path: inset(0 100% 0 0);
+        animation: stream 0.48s linear 0.25s forwards;
+      }
+      .sub {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 12px;
+        fill: #9ca3af;
+        clip-path: inset(0 100% 0 0);
+        animation: stream 0.65s linear 0.78s forwards;
+      }
+      @keyframes stream {
+        from { clip-path: inset(0 100% 0 0); }
+        to { clip-path: inset(0 0% 0 0); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .heading, .sub {
+          animation: none;
+          clip-path: inset(0 0% 0 0);
+        }
+      }
+    </style>
+  </defs>
+  <rect class="card" x="0.5" y="0.5" width="819" height="57" rx="10" />
+  <text class="heading" x="24" y="35">Technical Proficiency</text>
+  <text class="sub" x="255" y="34">Languages · Frameworks &amp; Libraries · Cloud &amp; Infrastructure</text>
+</svg>
