@@ -1,10 +1,6 @@
 ![Header](./banner.svg)
 
 <p align="center">
-  <img src="./aadarsh.svg" alt="Aadarsh" width="440" />
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/aadarshrai1801/"><img src="./badgeLinkedin.svg" alt="LinkedIn" height="28" /></a>
   <a href="mailto:aadarsh@rudrastech.com"><img src="./badgeEmail.svg" alt="Email" height="28" /></a>
   <a href="https://github.com/Aadarshrai1801"><img src="./badgeGithub.svg" alt="GitHub" height="28" /></a>
