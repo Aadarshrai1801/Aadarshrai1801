@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="110 0 520 136" width="520" height="136" role="img" aria-label="Aadarsh animated signature">
+  <defs>
+    <linearGradient id="goldInk" gradientUnits="userSpaceOnUse" x1="150" y1="20" x2="585" y2="115">
+      <stop offset="0%" stop-color="#B8863B" />
+      <stop offset="28%" stop-color="#E5C482" />
+      <stop offset="55%" stop-color="#F4DEB0" />
+      <stop offset="80%" stop-color="#D4AA63" />
+      <stop offset="100%" stop-color="#9F712C" />
+    </linearGradient>
+    <style>
+      .stroke {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-dasharray: 1010;
+        stroke-dashoffset: 1010;
+      }
+      .ink {
+        stroke: url(#goldInk);
+        stroke-width: 3.6;
+        opacity: 0;
+        animation: drawStroke 0.38s cubic-bezier(0.37, 0, 0.22, 1) forwards;
+      }
+      .ink-cap {
+        stroke-width: 4.0;
+      }
+      .ink-thin {
+        stroke-width: 2.7;
+      }
+      .halo {
+        stroke: #DFB871;
+        stroke-width: 7.2;
+        stroke-opacity: 0.15;
+        opacity: 0;
+        animation: drawStroke 0.38s cubic-bezier(0.37, 0, 0.22, 1) forwards;
+      }
+      .glint {
+        fill: none;
+        stroke: #FFF6DF;
+        stroke-width: 2.0;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-dasharray: 90 1100;
+        stroke-dashoffset: 100;
+        opacity: 0;
+        animation: glintSweep 6s ease-in-out infinite;
+      }
+
+      .s1 { animation-duration: 0.44s; animation-delay: 0.10s; }
+      .s2 { animation-duration: 0.24s; animation-delay: 0.50s; }
+      .s3 { animation-duration: 0.34s; animation-delay: 0.70s; }
+      .s4 { animation-duration: 0.40s; animation-delay: 1.00s; }
+      .s5 { animation-duration: 0.34s; animation-delay: 1.36s; }
+      .s6 { animation-duration: 0.26s; animation-delay: 1.66s; }
+      .s7 { animation-duration: 0.28s; animation-delay: 1.88s; }
+      .s8 { animation-duration: 0.38s; animation-delay: 2.12s; }
+      .s9 { animation-duration: 0.46s; animation-delay: 2.46s; }
+
+      .g1 { animation-delay: 3.10s; }
+      .g2 { animation-delay: 3.20s; }
+      .g3 { animation-delay: 3.30s; }
+      .g4 { animation-delay: 3.42s; }
+      .g5 { animation-delay: 3.54s; }
+      .g6 { animation-delay: 3.64s; }
+      .g7 { animation-delay: 3.74s; }
+      .g8 { animation-delay: 3.84s; }
+      .g9 { animation-delay: 3.96s; }
+
+      .node-core {
+        fill: #F5E2B8;
+        opacity: 0;
+        animation: nodeAppear 0.35s ease-out 2.86s forwards, nodePulse 3.2s ease-in-out 3.25s infinite;
+      }
+      .node-ring {
+        fill: none;
+        stroke: #D4AA63;
+        stroke-width: 1.4;
+        opacity: 0;
+        transform-origin: 579px 112px;
+        animation: ringPulse 3.2s ease-out 2.92s infinite;
+      }
+
+      @keyframes drawStroke {
+        0% {
+          stroke-dashoffset: 1010;
+          opacity: 0;
+        }
+        4% {
+          opacity: 1;
+        }
+        100% {
+          stroke-dashoffset: 0;
+          opacity: 1;
+        }
+      }
+      @keyframes glintSweep {
+        0% {
+          stroke-dashoffset: 100;
+          opacity: 0;
+        }
+        2% {
+          opacity: 0.72;
+        }
+        20% {
+          stroke-dashoffset: -1000;
+          opacity: 0.72;
+        }
+        23%, 100% {
+          stroke-dashoffset: -1000;
+          opacity: 0;
+        }
+      }
+      @keyframes nodeAppear {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.55; }
+      }
+      @keyframes ringPulse {
+        0% {
+          opacity: 0.65;
+          transform: scale(0.75);
+        }
+        65% {
+          opacity: 0;
+          transform: scale(2.15);
+        }
+        100% {
+          opacity: 0;
+          transform: scale(2.15);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .stroke, .ink, .halo {
+          animation: none;
+          stroke-dashoffset: 0;
+          opacity: 1;
+        }
+        .glint, .node-ring {
+          animation: none;
+          opacity: 0;
+        }
+        .node-core {
+          animation: none;
+          opacity: 1;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Soft golden halo -->
+  <g aria-hidden="true">
+    <path pathLength="1000" class="stroke halo s1" d="M 158,91 C 163,97 170,96 177,86 C 188,70 202,42 213,20 C 223,46 232,73 241,96" />
+    <path pathLength="1000" class="stroke halo s2" d="M 160,72 Q 207,63 253,66" />
+    <path pathLength="1000" class="stroke halo s3" d="M 297,65 C 292,56 276,56 268,66 C 260,76 262,93 275,97 C 286,99 294,86 298,64 C 297,78 296,90 298,95 C 300,98 306,96 313,91" />
+    <path pathLength="1000" class="stroke halo s4" d="M 351,65 C 345,56 330,56 322,66 C 314,76 316,93 329,97 C 341,99 349,84 353,58 C 356,40 359,26 360,19 C 358,42 354,78 354,94 C 355,98 361,96 367,91" />
+    <path pathLength="1000" class="stroke halo s5" d="M 407,65 C 402,56 386,56 378,66 C 370,76 372,93 385,97 C 396,99 404,86 408,64 C 407,78 406,90 408,95 C 410,98 416,96 423,90" />
+    <path pathLength="1000" class="stroke halo s6" d="M 435,59 C 433,71 431,85 429,96 C 431,82 435,61 449,59 C 455,58 460,61 459,66" />
+    <path pathLength="1000" class="stroke halo s7" d="M 497,64 C 494,57 480,57 474,64 C 469,70 475,74 484,77 C 493,80 498,84 494,90 C 489,97 474,97 468,90" />
+    <path pathLength="1000" class="stroke halo s8" d="M 522,19 C 518,45 514,72 510,96 C 513,77 522,59 536,59 C 546,59 549,66 546,78 C 544,87 542,93 546,96 C 550,98 558,95 568,89" />
+    <path pathLength="1000" class="stroke halo s9" d="M 156,116 Q 368,105 574,112" />
+  </g>
+
+  <!-- Primary calligraphic signature strokes -->
+  <g>
+    <path pathLength="1000" class="stroke ink ink-cap s1" d="M 158,91 C 163,97 170,96 177,86 C 188,70 202,42 213,20 C 223,46 232,73 241,96" />
+    <path pathLength="1000" class="stroke ink ink-thin s2" d="M 160,72 Q 207,63 253,66" />
+    <path pathLength="1000" class="stroke ink s3" d="M 297,65 C 292,56 276,56 268,66 C 260,76 262,93 275,97 C 286,99 294,86 298,64 C 297,78 296,90 298,95 C 300,98 306,96 313,91" />
+    <path pathLength="1000" class="stroke ink s4" d="M 351,65 C 345,56 330,56 322,66 C 314,76 316,93 329,97 C 341,99 349,84 353,58 C 356,40 359,26 360,19 C 358,42 354,78 354,94 C 355,98 361,96 367,91" />
+    <path pathLength="1000" class="stroke ink s5" d="M 407,65 C 402,56 386,56 378,66 C 370,76 372,93 385,97 C 396,99 404,86 408,64 C 407,78 406,90 408,95 C 410,98 416,96 423,90" />
+    <path pathLength="1000" class="stroke ink s6" d="M 435,59 C 433,71 431,85 429,96 C 431,82 435,61 449,59 C 455,58 460,61 459,66" />
+    <path pathLength="1000" class="stroke ink s7" d="M 497,64 C 494,57 480,57 474,64 C 469,70 475,74 484,77 C 493,80 498,84 494,90 C 489,97 474,97 468,90" />
+    <path pathLength="1000" class="stroke ink s8" d="M 522,19 C 518,45 514,72 510,96 C 513,77 522,59 536,59 C 546,59 549,66 546,78 C 544,87 542,93 546,96 C 550,98 558,95 568,89" />
+    <path pathLength="1000" class="stroke ink ink-thin s9" d="M 156,116 Q 368,105 574,112" />
+  </g>
+
+  <!-- Periodic champagne-gold shimmer sweep -->
+  <g aria-hidden="true">
+    <path pathLength="1000" class="glint g1" d="M 158,91 C 163,97 170,96 177,86 C 188,70 202,42 213,20 C 223,46 232,73 241,96" />
+    <path pathLength="1000" class="glint g2" d="M 160,72 Q 207,63 253,66" />
+    <path pathLength="1000" class="glint g3" d="M 297,65 C 292,56 276,56 268,66 C 260,76 262,93 275,97 C 286,99 294,86 298,64 C 297,78 296,90 298,95 C 300,98 306,96 313,91" />
+    <path pathLength="1000" class="glint g4" d="M 351,65 C 345,56 330,56 322,66 C 314,76 316,93 329,97 C 341,99 349,84 353,58 C 356,40 359,26 360,19 C 358,42 354,78 354,94 C 355,98 361,96 367,91" />
+    <path pathLength="1000" class="glint g5" d="M 407,65 C 402,56 386,56 378,66 C 370,76 372,93 385,97 C 396,99 404,86 408,64 C 407,78 406,90 408,95 C 410,98 416,96 423,90" />
+    <path pathLength="1000" class="glint g6" d="M 435,59 C 433,71 431,85 429,96 C 431,82 435,61 449,59 C 455,58 460,61 459,66" />
+    <path pathLength="1000" class="glint g7" d="M 497,64 C 494,57 480,57 474,64 C 469,70 475,74 484,77 C 493,80 498,84 494,90 C 489,97 474,97 468,90" />
+    <path pathLength="1000" class="glint g8" d="M 522,19 C 518,45 514,72 510,96 C 513,77 522,59 536,59 C 546,59 549,66 546,78 C 544,87 542,93 546,96 C 550,98 558,95 568,89" />
+    <path pathLength="1000" class="glint g9" d="M 156,116 Q 368,105 574,112" />
+  </g>
+
+  <!-- Subtle glowing node accent echoing Banners.png -->
+  <circle class="node-ring" cx="579" cy="112" r="4.5" />
+  <circle class="node-core" cx="579" cy="112" r="2.4" />
+</svg>

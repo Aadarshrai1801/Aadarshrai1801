@@ -1,6 +1,10 @@
 ![Header](./Banners.png)
 
 <div align="center">
+  <img src="./aadarsh.svg" alt="Aadarsh" width="440" />
+</div>
+
+<div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aadarshrai1801/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aadarsh@rudrastech.com)
@@ -13,50 +17,6 @@
 I am an **AI and Machine Learning Engineer** focused on building practical, production-oriented machine learning systems and intelligent applications. My experience spans machine learning, deep learning, NLP, computer vision, data engineering, web development, and model deployment.
 
 I specialize in developing end-to-end solutions—from data collection and preprocessing to model training, evaluation, API development, and deployment. I have hands-on experience with **Python, TensorFlow, Scikit-learn, Flask, FastAPI, MongoDB, MLflow, Docker, Playwright, and cloud deployment**, with a particular interest in building reliable systems that solve real-world problems.
-
-## Selected Projects
-
-### [MarketPulse](https://github.com/Aadarshrai1801/market-pulse)
-
-**Real-Time Supermarket Price Intelligence Platform**
-
-* **Core Technology**: Python, Flask, Playwright, MongoDB, JavaScript, HTML/CSS
-* **Description**: A price intelligence platform that collects and analyzes product prices across major UAE supermarkets to help users compare prices and track market trends.
-* **Key Features**:
-
-  * Automates price extraction across major UAE supermarkets using Playwright-based scraping pipelines.
-  * Normalizes prices into comparable price-per-kilogram metrics and tracks historical trends in MongoDB.
-  * Provides APIs for scraping jobs, historical data, and product metadata, optimized for cloud deployment.
-
-### [Plantix](https://github.com/Aadarshrai1801/Plantix)
-
-**AI-Powered Plant Disease Detection System**
-
-* **Core Technology**: Python, TensorFlow, Deep Learning
-* **Description**: An intelligent computer system designed to analyze plants images and find disease present in them.
-* **Key Features**:
-
-  * End-to-end deep learning pipeline for image-based disease classification, using GPU-accelerated training.
-
-### [IntelliCast](https://github.com/Aadarshrai1801/Intellicast)
-
-**AI-Powered Medical Chatbot & Healthcare Assistant**
-
-- **Core Technology**: Python, NLP, Large Language Models, RAG, Streamlit, Vector Database
-- **Description**: An intelligent medical chatbot designed to provide users with conversational healthcare information by understanding natural-language queries and retrieving relevant medical knowledge.
-- **Key Features**:
-  
-  * Uses RAG and semantic search over a medical knowledge base to deliver context-aware healthcare guidance through an interactive Streamlit interface.
-
-### [QuickShow](https://github.com/Aadarshrai1801/QuickShow)
-
-**Full-Stack Movie Ticket Booking Platform**
-
-* **Core Technology**: MERN Stack, React, Node.js, Express, MongoDB
-* **Description**: A full-stack movie ticket booking platform designed to provide users with a streamlined experience for discovering movies and managing bookings.
-* **Key Features**:
-
-  * React frontend with a Node.js/Express/MongoDB backend, supporting end-to-end movie browsing and booking workflows.
 
 ## Technical Proficiency
 
