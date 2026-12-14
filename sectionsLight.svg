@@ -4,67 +4,49 @@
       .rule { stroke: #d0d7de; stroke-width: 1; }
       .heading {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        font-size: 24px;
-        font-weight: 600;
-        fill: #1f2328;
+        font-size: 24px; font-weight: 600; fill: #1f2328;
       }
       .heading-sub {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        font-size: 22px;
-        font-weight: 600;
-        fill: #1f2328;
+        font-size: 22px; font-weight: 600; fill: #1f2328;
       }
       .body {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        font-size: 15.5px;
-        font-weight: 400;
-        fill: #1f2328;
+        font-size: 15.5px; font-weight: 400; fill: #1f2328;
       }
       .hl { font-weight: 600; fill: #1f2328; }
       .cat {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        font-size: 14.5px;
-        font-weight: 600;
-        fill: #1f2328;
+        font-size: 14.5px; font-weight: 600; fill: #1f2328;
       }
-      .btxt {
-        font-family: Verdana, Geneva, sans-serif;
-        font-size: 11px;
-        font-weight: 600;
-        fill: #ffffff;
-      }
-      .btxt-dark {
-        font-family: Verdana, Geneva, sans-serif;
-        font-size: 11px;
-        font-weight: 600;
-        fill: #111111;
-      }
+      .btxt { font-family: Verdana, Geneva, sans-serif; font-size: 11px; font-weight: 600; fill: #ffffff; }
+      .btxt-dark { font-family: Verdana, Geneva, sans-serif; font-size: 11px; font-weight: 600; fill: #111111; }
     </style>
 
-    <clipPath id="ah"><rect x="0" y="0" width="0" height="32"><animate attributeName="width" from="0" to="180" begin="2.70s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="ar"><rect x="0" y="34" width="0" height="4"><animate attributeName="width" from="0" to="820" begin="2.80s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="a1"><rect x="0" y="42" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="2.95s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="a2"><rect x="0" y="66" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="3.17s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="a3"><rect x="0" y="90" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="3.39s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="a4"><rect x="0" y="114" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="3.61s" dur="0.16s" fill="freeze" /></rect></clipPath>
-    <clipPath id="a5"><rect x="0" y="150" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="3.79s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="a6"><rect x="0" y="174" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="4.01s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="a7"><rect x="0" y="198" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="4.23s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="a8"><rect x="0" y="222" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="4.45s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="a9"><rect x="0" y="246" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="4.67s" dur="0.18s" fill="freeze" /></rect></clipPath>
+    <clipPath id="ah"><rect x="0" y="0" width="0" height="32"><animate attributeName="width" from="0" to="180" begin="2.55s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="ar"><rect x="0" y="34" width="0" height="4"><animate attributeName="width" from="0" to="820" begin="2.65s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="a1"><rect x="0" y="42" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="2.80s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="a2"><rect x="0" y="66" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="3.02s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="a3"><rect x="0" y="90" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="3.24s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="a4"><rect x="0" y="114" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="3.46s" dur="0.16s" fill="freeze" /></rect></clipPath>
+    <clipPath id="a5"><rect x="0" y="150" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="3.64s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="a6"><rect x="0" y="174" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="3.86s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="a7"><rect x="0" y="198" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="4.08s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="a8"><rect x="0" y="222" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="4.30s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="a9"><rect x="0" y="246" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="4.52s" dur="0.18s" fill="freeze" /></rect></clipPath>
 
-    <clipPath id="th"><rect x="0" y="293" width="0" height="32"><animate attributeName="width" from="0" to="280" begin="4.90s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="tr"><rect x="0" y="327" width="0" height="4"><animate attributeName="width" from="0" to="820" begin="5.00s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="tr1"><rect x="0" y="335" width="0" height="60"><animate attributeName="width" from="0" to="520" begin="5.18s" dur="0.24s" fill="freeze" /></rect></clipPath>
-    <clipPath id="tr2"><rect x="0" y="395" width="0" height="60"><animate attributeName="width" from="0" to="520" begin="5.42s" dur="0.24s" fill="freeze" /></rect></clipPath>
-    <clipPath id="tr3"><rect x="0" y="455" width="0" height="64"><animate attributeName="width" from="0" to="520" begin="5.66s" dur="0.24s" fill="freeze" /></rect></clipPath>
+    <clipPath id="th"><rect x="0" y="293" width="0" height="32"><animate attributeName="width" from="0" to="280" begin="4.75s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="tr"><rect x="0" y="327" width="0" height="4"><animate attributeName="width" from="0" to="820" begin="4.85s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="tr1"><rect x="0" y="335" width="0" height="60"><animate attributeName="width" from="0" to="520" begin="5.03s" dur="0.24s" fill="freeze" /></rect></clipPath>
+    <clipPath id="tr2"><rect x="0" y="395" width="0" height="60"><animate attributeName="width" from="0" to="520" begin="5.27s" dur="0.24s" fill="freeze" /></rect></clipPath>
+    <clipPath id="tr3"><rect x="0" y="455" width="0" height="64"><animate attributeName="width" from="0" to="520" begin="5.51s" dur="0.24s" fill="freeze" /></rect></clipPath>
 
-    <clipPath id="gh"><rect x="0" y="540" width="0" height="32"><animate attributeName="width" from="0" to="220" begin="5.95s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="gr"><rect x="0" y="574" width="0" height="4"><animate attributeName="width" from="0" to="820" begin="6.05s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="g1"><rect x="0" y="582" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="6.22s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="g2"><rect x="0" y="606" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="6.44s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="g3"><rect x="0" y="630" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="6.66s" dur="0.22s" fill="freeze" /></rect></clipPath>
-    <clipPath id="g4"><rect x="0" y="654" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="6.88s" dur="0.16s" fill="freeze" /></rect></clipPath>
+    <clipPath id="gh"><rect x="0" y="540" width="0" height="32"><animate attributeName="width" from="0" to="220" begin="5.80s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="gr"><rect x="0" y="574" width="0" height="4"><animate attributeName="width" from="0" to="820" begin="5.90s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="g1"><rect x="0" y="582" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="6.07s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="g2"><rect x="0" y="606" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="6.29s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="g3"><rect x="0" y="630" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="6.51s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="g4"><rect x="0" y="654" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="6.73s" dur="0.16s" fill="freeze" /></rect></clipPath>
   </defs>
 
   <text class="heading" x="0" y="24" clip-path="url(#ah)">About Me</text>

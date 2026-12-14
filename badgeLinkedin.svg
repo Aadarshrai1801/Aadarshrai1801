@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 28" width="112" height="28" role="img" aria-label="LinkedIn">
   <g opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="2.15s" dur="0.20s" fill="freeze" />
+    <animate attributeName="opacity" from="0" to="1" begin="2.00s" dur="0.20s" fill="freeze" />
     <rect width="112" height="28" rx="3" fill="#0077B5" />
     <rect x="11" y="7" width="14" height="14" rx="2" fill="#ffffff" />
     <text x="18" y="18" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="800" fill="#0077B5">in</text>

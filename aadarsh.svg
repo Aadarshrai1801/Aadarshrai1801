@@ -9,56 +9,20 @@
     </linearGradient>
 
     <style>
-      .ink-hair {
-        fill: none;
-        stroke: url(#goldInk);
-        stroke-width: 1.6;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-      }
-      .ink-press {
-        fill: none;
-        stroke: url(#goldInk);
-        stroke-width: 3.1;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-      }
-      .ink-heavy {
-        fill: none;
-        stroke: url(#goldInk);
-        stroke-width: 3.6;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-      }
-      .ink-tap {
-        fill: none;
-        stroke: url(#goldInk);
-        stroke-width: 2.3;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-      }
+      .ink-hair { fill: none; stroke: url(#goldInk); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .ink-press { fill: none; stroke: url(#goldInk); stroke-width: 3.1; stroke-linecap: round; stroke-linejoin: round; }
+      .ink-heavy { fill: none; stroke: url(#goldInk); stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round; }
+      .ink-tap { fill: none; stroke: url(#goldInk); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
 
       .mask-a {
-        fill: none;
-        stroke: #ffffff;
-        stroke-width: 5.4;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-        stroke-dasharray: 1010;
-        stroke-dashoffset: 1010;
-        opacity: 0;
-        animation: drawA 0.34s linear 0.45s forwards;
+        fill: none; stroke: #ffffff; stroke-width: 5.4; stroke-linecap: round; stroke-linejoin: round;
+        stroke-dasharray: 1010; stroke-dashoffset: 1010; opacity: 0;
+        animation: drawA 0.34s linear 0.35s forwards;
       }
       .mask-rest {
-        fill: none;
-        stroke: #ffffff;
-        stroke-width: 5.4;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-        stroke-dasharray: 1010;
-        stroke-dashoffset: 1010;
-        opacity: 0;
-        animation: drawRest 1.35s linear 0.78s forwards;
+        fill: none; stroke: #ffffff; stroke-width: 5.4; stroke-linecap: round; stroke-linejoin: round;
+        stroke-dasharray: 1010; stroke-dashoffset: 1010; opacity: 0;
+        animation: drawRest 1.32s linear 0.68s forwards;
       }
 
       @keyframes drawA {

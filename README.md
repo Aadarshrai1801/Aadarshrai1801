@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="./banner.svg" alt="Header" width="700" />
+  <img src="./aadarsh.svg#gh-dark-mode-only" alt="Aadarsh" width="520" />
+  <img src="./aadarshLight.svg#gh-light-mode-only" alt="Aadarsh" width="520" />
 </p>
 
 <p align="center">

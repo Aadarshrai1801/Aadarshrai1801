@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 6 490 116" width="490" height="116" role="img" aria-label="Aadarsh signature">
+  <defs>
+    <linearGradient id="goldInk" gradientUnits="userSpaceOnUse" x1="36" y1="15" x2="482" y2="115">
+      <stop offset="0%" stop-color="#754C11" />
+      <stop offset="35%" stop-color="#A87424" />
+      <stop offset="65%" stop-color="#8A5C18" />
+      <stop offset="100%" stop-color="#5E3B0A" />
+    </linearGradient>
+
+    <style>
+      .ink-hair { fill: none; stroke: url(#goldInk); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .ink-press { fill: none; stroke: url(#goldInk); stroke-width: 3.1; stroke-linecap: round; stroke-linejoin: round; }
+      .ink-heavy { fill: none; stroke: url(#goldInk); stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round; }
+      .ink-tap { fill: none; stroke: url(#goldInk); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+
+      .mask-a {
+        fill: none; stroke: #ffffff; stroke-width: 5.4; stroke-linecap: round; stroke-linejoin: round;
+        stroke-dasharray: 1010; stroke-dashoffset: 1010; opacity: 0;
+        animation: drawA 0.34s linear 0.35s forwards;
+      }
+      .mask-rest {
+        fill: none; stroke: #ffffff; stroke-width: 5.4; stroke-linecap: round; stroke-linejoin: round;
+        stroke-dasharray: 1010; stroke-dashoffset: 1010; opacity: 0;
+        animation: drawRest 1.32s linear 0.68s forwards;
+      }
+
+      @keyframes drawA {
+        0% { stroke-dashoffset: 1010; opacity: 0; }
+        3% { stroke-dashoffset: 985; opacity: 1; }
+        46% { stroke-dashoffset: 455; opacity: 1; }
+        62% { stroke-dashoffset: 375; opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: 1; }
+      }
+      @keyframes drawRest {
+        0% { stroke-dashoffset: 1010; opacity: 0; }
+        2% { stroke-dashoffset: 992; opacity: 1; }
+        17% { stroke-dashoffset: 790; opacity: 1; }
+        28% { stroke-dashoffset: 695; opacity: 1; }
+        41% { stroke-dashoffset: 545; opacity: 1; }
+        53% { stroke-dashoffset: 440; opacity: 1; }
+        63% { stroke-dashoffset: 345; opacity: 1; }
+        75% { stroke-dashoffset: 225; opacity: 1; }
+        85% { stroke-dashoffset: 135; opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: 1; }
+      }
+    </style>
+
+    <mask id="revealA" maskUnits="userSpaceOnUse" x="0" y="0" width="520" height="140">
+      <path pathLength="1000" class="mask-a" d="M 36,85 C 40,94 46,96 52,92 C 70,74 94,36 112,15 C 115,17 118,38 120,56 C 122,74 123,88 123,96" />
+    </mask>
+    <mask id="revealRest" maskUnits="userSpaceOnUse" x="0" y="0" width="520" height="140">
+      <path pathLength="1000" class="mask-rest" d="M 123,96 C 114,84 82,72 38,70 C 66,64 116,60 152,68 C 160,70 165,73 168,74 C 158,70 149,78 152,88 C 155,94 167,91 172,73 C 172,82 172,90 178,91 C 192,89 204,78 210,74 C 201,69 191,78 194,87 C 197,94 209,88 214,72 C 221,48 226,24 229,18 C 225,40 218,74 216,86 C 218,92 222,92 228,89 C 238,85 245,77 248,74 C 240,70 231,78 234,87 C 237,94 248,89 252,74 C 252,83 253,89 260,90 C 270,86 276,74 279,70 C 284,73 290,71 293,69 C 291,79 290,87 297,89 C 309,85 316,74 320,69 C 326,77 329,85 322,90 C 315,93 310,89 314,86 C 320,84 330,87 338,87 C 350,72 364,34 370,18 C 365,38 357,72 354,89 C 361,76 371,68 379,70 C 383,73 381,82 380,89 C 398,90 448,83 480,83 C 483,88 474,97 412,103 C 300,110 175,112 92,115" />
+    </mask>
+  </defs>
+
+  <g mask="url(#revealA)">
+    <path class="ink-hair" d="M 36,85 C 40,94 46,96 52,92 C 70,74 94,36 112,15 C 115,17 118,38 120,56 C 122,74 123,88 123,96" />
+    <path class="ink-tap" d="M 60,84 C 75,67 93,40 107,21" />
+    <path class="ink-heavy" d="M 112,16 C 115,24 119,46 121,68 C 122,81 123,89 123,95" />
+  </g>
+  <g mask="url(#revealRest)">
+    <path class="ink-hair" d="M 123,96 C 114,84 82,72 38,70 C 66,64 116,60 152,68 C 160,70 165,73 168,74 C 158,70 149,78 152,88 C 155,94 167,91 172,73 C 172,82 172,90 178,91 C 192,89 204,78 210,74 C 201,69 191,78 194,87 C 197,94 209,88 214,72 C 221,48 226,24 229,18 C 225,40 218,74 216,86 C 218,92 222,92 228,89 C 238,85 245,77 248,74 C 240,70 231,78 234,87 C 237,94 248,89 252,74 C 252,83 253,89 260,90 C 270,86 276,74 279,70 C 284,73 290,71 293,69 C 291,79 290,87 297,89 C 309,85 316,74 320,69 C 326,77 329,85 322,90 C 315,93 310,89 314,86 C 320,84 330,87 338,87 C 350,72 364,34 370,18 C 365,38 357,72 354,89 C 361,76 371,68 379,70 C 383,73 381,82 380,89 C 398,90 448,83 480,83 C 483,88 474,97 412,103 C 300,110 175,112 92,115" />
+    <path class="ink-tap" d="M 52,69 C 80,64 118,61 146,66" />
+    <path class="ink-press" d="M 157,72 C 151,76 150,84 153,89" />
+    <path class="ink-tap" d="M 172,74 C 172,82 172,88 176,90" />
+    <path class="ink-press" d="M 199,71 C 193,76 192,83 195,88" />
+    <path class="ink-heavy" d="M 228,21 C 224,42 218,73 216,86" />
+    <path class="ink-press" d="M 239,72 C 233,76 232,83 235,88" />
+    <path class="ink-tap" d="M 252,75 C 252,82 253,87 257,89" />
+    <path class="ink-press" d="M 292,71 C 291,78 291,85 294,88" />
+    <path class="ink-press" d="M 321,71 C 326,77 328,84 324,89" />
+    <path class="ink-heavy" d="M 368,21 C 363,41 357,72 354,88" />
+    <path class="ink-press" d="M 380,72 C 382,76 381,83 380,88" />
+    <path class="ink-tap" d="M 468,94 C 446,99 390,104 300,108 C 224,111 160,113 118,114" />
+  </g>
+</svg>
