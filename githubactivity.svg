@@ -16,49 +16,20 @@
         fill: #e6edf3;
       }
       .hl { font-weight: 600; fill: #f4deb0; }
-      .status-txt {
-        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-        font-size: 11px;
-        fill: #8b949e;
-      }
     </style>
 
-    <clipPath id="gh">
-      <rect x="28" y="16" width="0" height="28">
-        <animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;210;210;0" keyTimes="0;0.27;0.30;0.965;1" />
-      </rect>
-    </clipPath>
-    <clipPath id="g1">
-      <rect x="28" y="64" width="0" height="24">
-        <animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;775;775;0" keyTimes="0;0.305;0.345;0.965;1" />
-      </rect>
-    </clipPath>
-    <clipPath id="g2">
-      <rect x="28" y="88" width="0" height="24">
-        <animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;775;775;0" keyTimes="0;0.345;0.385;0.965;1" />
-      </rect>
-    </clipPath>
-    <clipPath id="g3">
-      <rect x="28" y="112" width="0" height="24">
-        <animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;775;775;0" keyTimes="0;0.385;0.425;0.965;1" />
-      </rect>
-    </clipPath>
-    <clipPath id="g4">
-      <rect x="28" y="136" width="0" height="24">
-        <animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;775;775;0" keyTimes="0;0.425;0.45;0.965;1" />
-      </rect>
-    </clipPath>
+    <clipPath id="gh"><rect x="28" y="16" width="0" height="28"><animate attributeName="width" from="0" to="210" begin="7.22s" dur="0.26s" fill="freeze" /></rect></clipPath>
+    <clipPath id="g1"><rect x="28" y="64" width="0" height="24"><animate attributeName="width" from="0" to="775" begin="7.48s" dur="0.28s" fill="freeze" /></rect></clipPath>
+    <clipPath id="g2"><rect x="28" y="88" width="0" height="24"><animate attributeName="width" from="0" to="775" begin="7.76s" dur="0.26s" fill="freeze" /></rect></clipPath>
+    <clipPath id="g3"><rect x="28" y="112" width="0" height="24"><animate attributeName="width" from="0" to="775" begin="8.02s" dur="0.26s" fill="freeze" /></rect></clipPath>
+    <clipPath id="g4"><rect x="28" y="136" width="0" height="24"><animate attributeName="width" from="0" to="775" begin="8.28s" dur="0.16s" fill="freeze" /></rect></clipPath>
   </defs>
 
-  <rect class="card" x="0.5" y="0.5" width="819" height="183" rx="10" />
-  <circle cx="744" cy="31" r="3" fill="#d4aa63">
-    <animate attributeName="opacity" dur="1.2s" repeatCount="indefinite" values="1;0.25;1" />
-  </circle>
-  <text class="status-txt" x="753" y="35">stream</text>
-  <line class="accent-rule" x1="28" y1="52" x2="792" y2="52" />
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="7.02s" dur="0.20s" fill="freeze" />
+    <rect class="card" x="0.5" y="0.5" width="819" height="183" rx="10" />
+    <line class="accent-rule" x1="28" y1="52" x2="792" y2="52" />
 
-  <g>
-    <animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.945;0.965;1" />
     <text class="heading" x="28" y="38" clip-path="url(#gh)">GitHub Activity</text>
     <text class="body" x="28" y="82" clip-path="url(#g1)">I use GitHub to document and build projects across <tspan class="hl">machine learning, artificial</tspan></text>
     <text class="body" x="28" y="106" clip-path="url(#g2)"><tspan class="hl">intelligence, web development, automation, and data-driven applications.</tspan> My</text>

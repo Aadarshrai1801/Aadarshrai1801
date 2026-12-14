@@ -1,0 +1,298 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340" role="img" aria-label="Aadarsh Rai - AI Engineer">
+  <defs>
+    <radialGradient id="globeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4aa63" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#8a6c3a" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8e6" stop-opacity="0.95" />
+      <stop offset="35%" stop-color="#e5c482" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#d4aa63" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="textAmbient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4aa63" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="goldInk" gradientUnits="userSpaceOnUse" x1="36" y1="15" x2="482" y2="115">
+      <stop offset="0%" stop-color="#C9994E" />
+      <stop offset="30%" stop-color="#EBD095" />
+      <stop offset="58%" stop-color="#FFF2D6" />
+      <stop offset="85%" stop-color="#DFB871" />
+      <stop offset="100%" stop-color="#B8883C" />
+    </linearGradient>
+    <linearGradient id="ruleFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4aa63" stop-opacity="0" />
+      <stop offset="25%" stop-color="#d4aa63" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#f4deb0" stop-opacity="0.85" />
+      <stop offset="75%" stop-color="#d4aa63" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#d4aa63" stop-opacity="0" />
+    </linearGradient>
+
+    <style>
+      .backdrop {
+        opacity: 0;
+        animation: fadeIn 0.35s ease-out 0s forwards;
+      }
+      .ink-hair {
+        fill: none;
+        stroke: url(#goldInk);
+        stroke-width: 1.7;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-press {
+        fill: none;
+        stroke: url(#goldInk);
+        stroke-width: 3.1;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-heavy {
+        fill: none;
+        stroke: url(#goldInk);
+        stroke-width: 3.6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .ink-tap {
+        fill: none;
+        stroke: url(#goldInk);
+        stroke-width: 2.3;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .mask-a {
+        fill: none;
+        stroke: #ffffff;
+        stroke-width: 5.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-dasharray: 1010;
+        stroke-dashoffset: 1010;
+        opacity: 0;
+        animation: drawA 0.34s linear 0.40s forwards;
+      }
+      .mask-rest {
+        fill: none;
+        stroke: #ffffff;
+        stroke-width: 5.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-dasharray: 1010;
+        stroke-dashoffset: 1010;
+        opacity: 0;
+        animation: drawRest 1.15s linear 0.73s forwards;
+      }
+
+      .sub-reveal {
+        opacity: 0;
+        animation: fadeIn 0.35s ease-out 1.88s forwards;
+      }
+      .tag-reveal {
+        opacity: 0;
+        animation: fadeIn 0.35s ease-out 2.02s forwards;
+      }
+
+      .bin {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 9px;
+        fill: #4c4538;
+        opacity: 0.42;
+      }
+      .net-back { stroke: #4e4638; stroke-width: 0.7; opacity: 0.45; fill: none; }
+      .net-front { stroke: #b8a586; stroke-width: 0.85; opacity: 0.62; fill: none; }
+      .circuit { stroke: #2c2821; stroke-width: 1; fill: none; }
+      .circuit-dot { stroke: #3d372d; stroke-width: 1; fill: #050505; }
+      .slash { font-family: ui-monospace, monospace; font-size: 9px; letter-spacing: 1px; fill: #464036; }
+      .role {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 13.5px;
+        font-weight: 500;
+        letter-spacing: 6.5px;
+        fill: #d4b175;
+      }
+      .tagline {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 9px;
+        font-weight: 500;
+        letter-spacing: 1.2px;
+        fill: #c7c2b8;
+      }
+
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes drawA {
+        0% { stroke-dashoffset: 1010; opacity: 0; }
+        3% { stroke-dashoffset: 985; opacity: 1; }
+        46% { stroke-dashoffset: 455; opacity: 1; }
+        62% { stroke-dashoffset: 375; opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: 1; }
+      }
+      @keyframes drawRest {
+        0% { stroke-dashoffset: 1010; opacity: 0; }
+        2% { stroke-dashoffset: 992; opacity: 1; }
+        17% { stroke-dashoffset: 790; opacity: 1; }
+        28% { stroke-dashoffset: 695; opacity: 1; }
+        41% { stroke-dashoffset: 545; opacity: 1; }
+        53% { stroke-dashoffset: 440; opacity: 1; }
+        63% { stroke-dashoffset: 345; opacity: 1; }
+        75% { stroke-dashoffset: 225; opacity: 1; }
+        85% { stroke-dashoffset: 135; opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: 1; }
+      }
+    </style>
+
+    <mask id="revealA" maskUnits="userSpaceOnUse" x="0" y="0" width="520" height="140">
+      <path pathLength="1000" class="mask-a" d="M 36,85 C 40,94 46,96 52,92 C 70,74 94,36 112,15 C 115,17 118,38 120,56 C 122,74 123,88 123,96" />
+    </mask>
+    <mask id="revealRest" maskUnits="userSpaceOnUse" x="0" y="0" width="520" height="140">
+      <path pathLength="1000" class="mask-rest" d="M 123,96 C 114,84 82,72 38,70 C 66,64 116,60 152,68 C 160,70 165,73 168,74 C 158,70 149,78 152,88 C 155,94 167,91 172,73 C 172,82 172,90 178,91 C 192,89 204,78 210,74 C 201,69 191,78 194,87 C 197,94 209,88 214,72 C 221,48 226,24 229,18 C 225,40 218,74 216,86 C 218,92 222,92 228,89 C 238,85 245,77 248,74 C 240,70 231,78 234,87 C 237,94 248,89 252,74 C 252,83 253,89 260,90 C 270,86 276,74 279,70 C 284,73 290,71 293,69 C 291,79 290,87 297,89 C 309,85 316,74 320,69 C 326,77 329,85 322,90 C 315,93 310,89 314,86 C 320,84 330,87 338,87 C 350,72 364,34 370,18 C 365,38 357,72 354,89 C 361,76 371,68 379,70 C 383,73 381,82 380,89 C 398,90 448,83 480,83 C 483,88 474,97 412,103 C 300,110 175,112 92,115" />
+    </mask>
+  </defs>
+
+  <g class="backdrop">
+    <!-- Deep obsidian card -->
+    <rect x="0.5" y="0.5" width="819" height="339" rx="10" fill="#050505" stroke="#1e1c18" stroke-width="1" />
+    <circle cx="228" cy="170" r="155" fill="url(#globeGlow)" />
+    <ellipse cx="600" cy="170" rx="190" ry="120" fill="url(#textAmbient)" />
+
+    <!-- Subtle binary columns on left edge -->
+    <text class="bin" x="18" y="42">1011 1001</text>
+    <text class="bin" x="18" y="58">0100 1101</text>
+    <text class="bin" x="18" y="74">1001 0010</text>
+    <text class="bin" x="18" y="90">0011 1010</text>
+    <text class="bin" x="18" y="138">1101 0101</text>
+    <text class="bin" x="18" y="154">0101 1100</text>
+    <text class="bin" x="18" y="218">1010 0011</text>
+    <text class="bin" x="18" y="234">0110 1001</text>
+    <text class="bin" x="18" y="250">1100 0110</text>
+    <text class="bin" x="18" y="294">0010 1101</text>
+
+    <!-- Neural sphere back lattice -->
+    <g class="net-back">
+      <line x1="116" y1="170" x2="186" y2="134" />
+      <line x1="130" y1="114" x2="214" y2="78" />
+      <line x1="174" y1="70" x2="278" y2="92" />
+      <line x1="228" y1="58" x2="268" y2="146" />
+      <line x1="286" y1="72" x2="312" y2="136" />
+      <line x1="340" y1="170" x2="268" y2="146" />
+      <line x1="326" y1="226" x2="256" y2="204" />
+      <line x1="284" y1="268" x2="198" y2="206" />
+      <line x1="228" y1="282" x2="154" y2="224" />
+      <line x1="170" y1="268" x2="146" y2="152" />
+      <line x1="130" y1="224" x2="198" y2="206" />
+      <line x1="186" y1="134" x2="278" y2="92" />
+      <line x1="198" y1="206" x2="308" y2="198" />
+    </g>
+
+    <!-- Neural sphere front wireframe -->
+    <g class="net-front">
+      <polygon points="116,170 130,114 160,102 146,152" />
+      <polygon points="130,114 174,70 214,78 160,102" />
+      <polygon points="174,70 228,58 286,72 278,92 214,78" />
+      <polygon points="286,72 326,116 312,136 278,92" />
+      <polygon points="326,116 340,170 308,198 312,136" />
+      <polygon points="340,170 326,226 284,268 264,246 308,198" />
+      <polygon points="284,268 228,282 206,254 264,246" />
+      <polygon points="228,282 170,268 154,224 206,254" />
+      <polygon points="170,268 130,224 116,170 146,152 154,224" />
+      <polygon points="160,102 214,78 222,165 186,134" />
+      <polygon points="214,78 278,92 268,146 222,165" />
+      <polygon points="278,92 312,136 268,146" />
+      <polygon points="268,146 308,198 256,204 222,165" />
+      <polygon points="222,165 256,204 198,206" />
+      <polygon points="186,134 222,165 198,206 146,152" />
+      <polygon points="146,152 198,206 154,224" />
+      <polygon points="198,206 256,204 264,246 206,254" />
+    </g>
+
+    <!-- Glowing neural nodes -->
+    <g>
+      <circle cx="222" cy="165" r="10" fill="url(#nodeGlow)" /><circle cx="222" cy="165" r="2.2" fill="#fffaf0" />
+      <circle cx="268" cy="146" r="9" fill="url(#nodeGlow)" /><circle cx="268" cy="146" r="2.0" fill="#fffaf0" />
+      <circle cx="186" cy="134" r="8" fill="url(#nodeGlow)" /><circle cx="186" cy="134" r="1.8" fill="#fffaf0" />
+      <circle cx="198" cy="206" r="8" fill="url(#nodeGlow)" /><circle cx="198" cy="206" r="1.8" fill="#fffaf0" />
+      <circle cx="256" cy="204" r="9" fill="url(#nodeGlow)" /><circle cx="256" cy="204" r="2.0" fill="#fffaf0" />
+      <circle cx="278" cy="92" r="7" fill="url(#nodeGlow)" /><circle cx="278" cy="92" r="1.6" fill="#f4deb0" />
+      <circle cx="160" cy="102" r="7" fill="url(#nodeGlow)" /><circle cx="160" cy="102" r="1.6" fill="#f4deb0" />
+      <circle cx="312" cy="136" r="7" fill="url(#nodeGlow)" /><circle cx="312" cy="136" r="1.6" fill="#f4deb0" />
+      <circle cx="308" cy="198" r="7" fill="url(#nodeGlow)" /><circle cx="308" cy="198" r="1.6" fill="#f4deb0" />
+      <circle cx="264" cy="246" r="7" fill="url(#nodeGlow)" /><circle cx="264" cy="246" r="1.6" fill="#f4deb0" />
+      <circle cx="154" cy="224" r="7" fill="url(#nodeGlow)" /><circle cx="154" cy="224" r="1.6" fill="#f4deb0" />
+      <circle cx="214" cy="78" r="6" fill="url(#nodeGlow)" /><circle cx="214" cy="78" r="1.4" fill="#d4aa63" />
+      <circle cx="146" cy="152" r="6" fill="url(#nodeGlow)" /><circle cx="146" cy="152" r="1.4" fill="#d4aa63" />
+      <circle cx="206" cy="254" r="6" fill="url(#nodeGlow)" /><circle cx="206" cy="254" r="1.4" fill="#d4aa63" />
+    </g>
+
+    <!-- Sweeping particle wave across left sphere -->
+    <g fill="#ebd095">
+      <circle cx="28" cy="192" r="1.1" opacity="0.25" /><circle cx="48" cy="184" r="1.3" opacity="0.35" />
+      <circle cx="68" cy="176" r="1.1" opacity="0.45" /><circle cx="88" cy="168" r="1.4" opacity="0.55" />
+      <circle cx="108" cy="162" r="1.2" opacity="0.65" /><circle cx="132" cy="160" r="1.5" opacity="0.72" />
+      <circle cx="156" cy="164" r="1.3" opacity="0.78" /><circle cx="182" cy="172" r="1.5" opacity="0.80" />
+      <circle cx="208" cy="181" r="1.3" opacity="0.72" /><circle cx="234" cy="186" r="1.6" opacity="0.78" />
+      <circle cx="262" cy="184" r="1.3" opacity="0.68" /><circle cx="290" cy="176" r="1.5" opacity="0.62" />
+      <circle cx="318" cy="166" r="1.2" opacity="0.50" /><circle cx="344" cy="156" r="1.3" opacity="0.38" />
+      <circle cx="370" cy="150" r="1.0" opacity="0.24" /><circle cx="394" cy="148" r="0.9" opacity="0.14" />
+      <circle cx="44" cy="198" r="0.9" opacity="0.20" /><circle cx="76" cy="186" r="1.0" opacity="0.38" />
+      <circle cx="118" cy="172" r="1.1" opacity="0.50" /><circle cx="168" cy="154" r="1.0" opacity="0.55" />
+      <circle cx="246" cy="196" r="1.1" opacity="0.52" /><circle cx="304" cy="182" r="1.0" opacity="0.42" />
+      <circle cx="356" cy="164" r="0.9" opacity="0.26" />
+    </g>
+
+    <!-- Right-side circuit traces -->
+    <g class="circuit">
+      <polyline points="680,18 712,18 728,34 786,34" />
+      <circle class="circuit-dot" cx="680" cy="18" r="2.2" />
+      <polyline points="722,58 756,58 772,74 804,74" />
+      <circle class="circuit-dot" cx="722" cy="58" r="2.2" />
+      <polyline points="708,308 742,308 758,292 802,292" />
+      <circle class="circuit-dot" cx="708" cy="308" r="2.2" />
+      <polyline points="668,324 716,324 732,308" />
+      <circle class="circuit-dot" cx="668" cy="324" r="2.2" />
+    </g>
+
+    <!-- Slash accents matching Banners.png -->
+    <text class="slash" x="512" y="64">//////</text>
+    <text class="slash" x="506" y="294">//////</text>
+  </g>
+
+  <!-- Animated Fast Founder Autograph in place of Aadarsh Rai -->
+  <g transform="translate(386, 84) scale(0.82)">
+    <g mask="url(#revealA)">
+      <path class="ink-hair" d="M 36,85 C 40,94 46,96 52,92 C 70,74 94,36 112,15 C 115,17 118,38 120,56 C 122,74 123,88 123,96" />
+      <path class="ink-tap" d="M 60,84 C 75,67 93,40 107,21" />
+      <path class="ink-heavy" d="M 112,16 C 115,24 119,46 121,68 C 122,81 123,89 123,95" />
+    </g>
+    <g mask="url(#revealRest)">
+      <path class="ink-hair" d="M 123,96 C 114,84 82,72 38,70 C 66,64 116,60 152,68 C 160,70 165,73 168,74 C 158,70 149,78 152,88 C 155,94 167,91 172,73 C 172,82 172,90 178,91 C 192,89 204,78 210,74 C 201,69 191,78 194,87 C 197,94 209,88 214,72 C 221,48 226,24 229,18 C 225,40 218,74 216,86 C 218,92 222,92 228,89 C 238,85 245,77 248,74 C 240,70 231,78 234,87 C 237,94 248,89 252,74 C 252,83 253,89 260,90 C 270,86 276,74 279,70 C 284,73 290,71 293,69 C 291,79 290,87 297,89 C 309,85 316,74 320,69 C 326,77 329,85 322,90 C 315,93 310,89 314,86 C 320,84 330,87 338,87 C 350,72 364,34 370,18 C 365,38 357,72 354,89 C 361,76 371,68 379,70 C 383,73 381,82 380,89 C 398,90 448,83 480,83 C 483,88 474,97 412,103 C 300,110 175,112 92,115" />
+      <path class="ink-tap" d="M 52,69 C 80,64 118,61 146,66" />
+      <path class="ink-press" d="M 157,72 C 151,76 150,84 153,89" />
+      <path class="ink-tap" d="M 172,74 C 172,82 172,88 176,90" />
+      <path class="ink-press" d="M 199,71 C 193,76 192,83 195,88" />
+      <path class="ink-heavy" d="M 228,21 C 224,42 218,73 216,86" />
+      <path class="ink-press" d="M 239,72 C 233,76 232,83 235,88" />
+      <path class="ink-tap" d="M 252,75 C 252,82 253,87 257,89" />
+      <path class="ink-press" d="M 292,71 C 291,78 291,85 294,88" />
+      <path class="ink-press" d="M 321,71 C 326,77 328,84 324,89" />
+      <path class="ink-heavy" d="M 368,21 C 363,41 357,72 354,88" />
+      <path class="ink-press" d="M 380,72 C 382,76 381,83 380,88" />
+      <path class="ink-tap" d="M 468,94 C 446,99 390,104 300,108 C 224,111 160,113 118,114" />
+    </g>
+  </g>
+
+  <!-- Title & Tagline below signature -->
+  <g class="sub-reveal">
+    <text class="role" x="602" y="206" text-anchor="middle">AI ENGINEER</text>
+    <rect x="468" y="218" width="268" height="1" fill="url(#ruleFade)" />
+  </g>
+  <g class="tag-reveal">
+    <text class="tagline" x="600" y="242" text-anchor="middle">
+      BUILDING <tspan fill="#d4b175">INTELLIGENT</tspan> SOLUTIONS. SHAPING THE <tspan fill="#d4b175">FUTURE.</tspan>
+    </text>
+  </g>
+</svg>
