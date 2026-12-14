@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 28" width="96" height="28" role="img" aria-label="Email">
   <g opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="2.05s" dur="0.20s" fill="freeze" />
+    <animate attributeName="opacity" from="0" to="1" begin="2.30s" dur="0.20s" fill="freeze" />
     <rect width="96" height="28" rx="3" fill="#D14836" />
     <path d="M12,9 L24,9 L24,19 L12,19 Z M12,9 L18,14.5 L24,9" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" />
     <text x="59" y="18" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#ffffff">EMAIL</text>
