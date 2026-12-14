@@ -1,50 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" width="820" height="310" role="img" aria-label="About Me">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 272" width="820" height="272" role="img" aria-label="About Me">
   <defs>
     <style>
-      .card { fill: #0b0d13; stroke: #21262d; stroke-width: 1; }
-      .accent-rule { stroke: #262b35; stroke-width: 1; }
+      .rule { stroke: #30363d; stroke-width: 1; }
       .heading {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        font-size: 21px;
-        font-weight: 700;
-        fill: #f4deb0;
+        font-size: 24px;
+        font-weight: 600;
+        fill: #f0f6fc;
       }
       .body {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        font-size: 14.5px;
+        font-size: 15.5px;
         font-weight: 400;
         fill: #e6edf3;
       }
-      .hl { font-weight: 600; fill: #f4deb0; }
+      .hl { font-weight: 600; fill: #f0f6fc; }
     </style>
 
-    <clipPath id="ch"><rect x="28" y="16" width="0" height="28"><animate attributeName="width" from="0" to="180" begin="2.95s" dur="0.28s" fill="freeze" /></rect></clipPath>
-    <clipPath id="c1"><rect x="28" y="64" width="0" height="24"><animate attributeName="width" from="0" to="775" begin="3.24s" dur="0.28s" fill="freeze" /></rect></clipPath>
-    <clipPath id="c2"><rect x="28" y="88" width="0" height="24"><animate attributeName="width" from="0" to="775" begin="3.52s" dur="0.28s" fill="freeze" /></rect></clipPath>
-    <clipPath id="c3"><rect x="28" y="112" width="0" height="24"><animate attributeName="width" from="0" to="775" begin="3.80s" dur="0.26s" fill="freeze" /></rect></clipPath>
-    <clipPath id="c4"><rect x="28" y="136" width="0" height="24"><animate attributeName="width" from="0" to="775" begin="4.06s" dur="0.18s" fill="freeze" /></rect></clipPath>
-    <clipPath id="c5"><rect x="28" y="172" width="0" height="24"><animate attributeName="width" from="0" to="775" begin="4.26s" dur="0.28s" fill="freeze" /></rect></clipPath>
-    <clipPath id="c6"><rect x="28" y="196" width="0" height="24"><animate attributeName="width" from="0" to="775" begin="4.54s" dur="0.26s" fill="freeze" /></rect></clipPath>
-    <clipPath id="c7"><rect x="28" y="220" width="0" height="24"><animate attributeName="width" from="0" to="775" begin="4.80s" dur="0.28s" fill="freeze" /></rect></clipPath>
-    <clipPath id="c8"><rect x="28" y="244" width="0" height="24"><animate attributeName="width" from="0" to="775" begin="5.08s" dur="0.28s" fill="freeze" /></rect></clipPath>
-    <clipPath id="c9"><rect x="28" y="268" width="0" height="24"><animate attributeName="width" from="0" to="775" begin="5.36s" dur="0.22s" fill="freeze" /></rect></clipPath>
+    <clipPath id="ch"><rect x="0" y="0" width="0" height="32"><animate attributeName="width" from="0" to="180" begin="2.80s" dur="0.26s" fill="freeze" /></rect></clipPath>
+    <clipPath id="cr"><rect x="0" y="34" width="0" height="4"><animate attributeName="width" from="0" to="820" begin="2.90s" dur="0.26s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c1"><rect x="0" y="42" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="3.08s" dur="0.28s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c2"><rect x="0" y="66" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="3.36s" dur="0.28s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c3"><rect x="0" y="90" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="3.64s" dur="0.26s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c4"><rect x="0" y="114" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="3.90s" dur="0.18s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c5"><rect x="0" y="150" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="4.10s" dur="0.28s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c6"><rect x="0" y="174" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="4.38s" dur="0.26s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c7"><rect x="0" y="198" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="4.64s" dur="0.28s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c8"><rect x="0" y="222" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="4.92s" dur="0.28s" fill="freeze" /></rect></clipPath>
+    <clipPath id="c9"><rect x="0" y="246" width="0" height="26"><animate attributeName="width" from="0" to="820" begin="5.20s" dur="0.22s" fill="freeze" /></rect></clipPath>
   </defs>
 
-  <g opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="2.75s" dur="0.22s" fill="freeze" />
-    <rect class="card" x="0.5" y="0.5" width="819" height="309" rx="10" />
-    <line class="accent-rule" x1="28" y1="52" x2="792" y2="52" />
+  <text class="heading" x="0" y="24" clip-path="url(#ch)">About Me</text>
+  <line class="rule" x1="0" y1="36" x2="820" y2="36" clip-path="url(#cr)" />
 
-    <text class="heading" x="28" y="38" clip-path="url(#ch)">About Me</text>
-    <text class="body" x="28" y="82" clip-path="url(#c1)">I am an <tspan class="hl">AI and Machine Learning Engineer</tspan> focused on building practical, production-</text>
-    <text class="body" x="28" y="106" clip-path="url(#c2)">oriented machine learning systems and intelligent applications. My experience spans</text>
-    <text class="body" x="28" y="130" clip-path="url(#c3)">machine learning, deep learning, NLP, computer vision, data engineering,</text>
-    <text class="body" x="28" y="154" clip-path="url(#c4)">web development, and model deployment.</text>
+  <text class="body" x="0" y="62" clip-path="url(#c1)">I am an <tspan class="hl">AI and Machine Learning Engineer</tspan> focused on building practical, production-</text>
+  <text class="body" x="0" y="86" clip-path="url(#c2)">oriented machine learning systems and intelligent applications. My experience spans</text>
+  <text class="body" x="0" y="110" clip-path="url(#c3)">machine learning, deep learning, NLP, computer vision, data engineering,</text>
+  <text class="body" x="0" y="134" clip-path="url(#c4)">web development, and model deployment.</text>
 
-    <text class="body" x="28" y="190" clip-path="url(#c5)">I specialize in developing end-to-end solutions—from data collection and preprocessing</text>
-    <text class="body" x="28" y="214" clip-path="url(#c6)">to model training, evaluation, API development, and deployment. I have hands-on</text>
-    <text class="body" x="28" y="238" clip-path="url(#c7)">experience with <tspan class="hl">Python, TensorFlow, Scikit-learn, Flask, FastAPI, MongoDB, MLflow,</tspan></text>
-    <text class="body" x="28" y="262" clip-path="url(#c8)"><tspan class="hl">Docker, Playwright, and cloud deployment</tspan>, with a particular interest in building</text>
-    <text class="body" x="28" y="286" clip-path="url(#c9)">reliable systems that solve real-world problems.</text>
-  </g>
+  <text class="body" x="0" y="170" clip-path="url(#c5)">I specialize in developing end-to-end solutions—from data collection and preprocessing</text>
+  <text class="body" x="0" y="194" clip-path="url(#c6)">to model training, evaluation, API development, and deployment. I have hands-on</text>
+  <text class="body" x="0" y="218" clip-path="url(#c7)">experience with <tspan class="hl">Python, TensorFlow, Scikit-learn, Flask, FastAPI, MongoDB, MLflow,</tspan></text>
+  <text class="body" x="0" y="242" clip-path="url(#c8)"><tspan class="hl">Docker, Playwright, and cloud deployment</tspan>, with a particular interest in building</text>
+  <text class="body" x="0" y="266" clip-path="url(#c9)">reliable systems that solve real-world problems.</text>
 </svg>
