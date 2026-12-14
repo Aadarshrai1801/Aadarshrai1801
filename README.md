@@ -1,4 +1,4 @@
-![Header](./Banners.png)
+![Header](./banner.svg)
 
 <p align="center">
   <img src="./aadarsh.svg" alt="Aadarsh" width="440" />
